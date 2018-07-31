@@ -3,7 +3,7 @@
 - https://blog.csdn.net/li_ning_/article/details/52117463 （TCP与UDP的区别）
 
 ## HTTP，Socket与TCP的区别
-
+```
 HTTP,Telnet,DNS...    这一层，属于应用层    
  |
 Socket                这一层，是传输层抽象出来的一层，本质是接口，即：传输层的接口
@@ -11,7 +11,7 @@ Socket                这一层，是传输层抽象出来的一层，本质是�
 TCP, UDP              这一层，是真正的数据传输层
  |
 IP                    这一层，是网络层
-
+```
 #### HTTP跟Socket的区别
 1. HTTP，是基于TCP的一个应用层，它建立的链接，大部分都是短链接； 也可以通过配置，建立长链接；建立的链接都是 可靠的，有序的
 2. Socket，可基于TCP，也可以基于UDP建立链接；建立的链接都是长链接； 基于TCP的socket链接，是可靠有序的，基于UDP的则不可靠
